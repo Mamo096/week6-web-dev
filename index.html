@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEATHER $ IT'S ELEMENTS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1> WEATHER $ IT'S ELEMENTS</h1>
+
+  <button id="messageBtn">Click Me!</button>
+  <p id="message"></p>
+
+  <section>
+    <h2> Theme Toggle</h2>
+    <button id="themeToggle">Toggle Light/Dark Mode</button>
+  </section>
+
+  <section>
+    <h2> Counter Game</h2>
+    <button id="incrementBtn">+1</button>
+    <button id="resetBtn">Reset</button>
+    <p>Score: <span id="counter">0</span></p>
+  </section>
+
+  <section>
+    <h2> FAQ Section</h2>
+    <div class="faq">
+      <h3 class="faq-question">What is Weather?</h3>
+      <p class="faq-answer">Weather refers to the atmospheric conditions in a specific area at a given time, including factors like temperature, humidity, and precipitation.</p>
+    </div>
+    <div class="faq">
+      <h3 class="faq-question">What is the elements of weather?</h3>
+      <p class="faq-answer">The elements of weather include temperature, humidity, precipitation, wind speed, and atmospheric pressure.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2> Sign Up Form</h2>
+    <form id="signupForm">
+      <label>Name:</label>
+      <input type="text" id="name" placeholder="Enter your name">
+      <small class="error" id="nameError"></small>
+
+      <label>Email:</label>
+      <input type="text" id="email" placeholder="Enter your email">
+      <small class="error" id="emailError"></small>
+
+      <label>Password:</label>
+      <input type="password" id="password" placeholder="Enter your password">
+      <small class="error" id="passwordError"></small>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formSuccess"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
